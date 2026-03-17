@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <EditText
+        android:id="@+id/etLessonTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Lesson Title"/>
+
+
+    <EditText
+        android:id="@+id/etVideoUrl"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Video URL"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/etLessonThumbnail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Thumbnail URL (optional)"
+        android:layout_marginTop="12dp"/>
+
+    <EditText
+        android:id="@+id/etLessonDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Lesson Description"
+        android:layout_marginTop="12dp"/>
+
+
+
+
+
+</LinearLayout>

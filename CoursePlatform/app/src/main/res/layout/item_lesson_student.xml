@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:padding="12dp"
+    android:background="@drawable/card_bg">
+
+    <!-- Lesson Thumbnail -->
+
+    <ImageView
+        android:id="@+id/lessonThumbnail"
+        android:layout_width="100dp"
+        android:layout_height="70dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/placeholder"/>
+
+    <!-- Lesson Text -->
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_toEndOf="@id/lessonThumbnail"
+        android:layout_marginStart="12dp"
+        android:layout_alignTop="@id/lessonThumbnail"
+        android:layout_alignBottom="@id/lessonThumbnail"
+        android:layout_toStartOf="@id/lessonStatusIcon">
+
+        <TextView
+            android:id="@+id/lessonTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:textSize="16sp"/>
+
+        <TextView
+            android:id="@+id/lessonDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"/>
+
+    </LinearLayout>
+
+    <!-- Lesson Status Icon -->
+
+    <ImageView
+        android:id="@+id/lessonStatusIcon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:src="@drawable/ic_check"/>
+
+</RelativeLayout>

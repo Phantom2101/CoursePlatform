@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="3dp">
+
+    ```
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp">
+
+        <!-- Lesson Thumbnail -->
+
+        <ImageView
+            android:id="@+id/lessonThumbnail"
+            android:layout_width="100dp"
+            android:layout_height="70dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_launcher_background"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Lesson Title -->
+
+        <TextView
+            android:id="@+id/lessonTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:text="Lesson Title"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@id/menuLesson"
+            app:layout_constraintStart_toEndOf="@id/lessonThumbnail"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Lesson Description -->
+
+        <TextView
+            android:id="@+id/lessonDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:text="Lesson Description"
+            android:textColor="#666666"
+            android:textSize="13sp"
+            app:layout_constraintEnd_toStartOf="@id/menuLesson"
+            app:layout_constraintStart_toEndOf="@id/lessonThumbnail"
+            app:layout_constraintTop_toBottomOf="@id/lessonTitle" />
+
+        <!-- Lesson Order -->
+
+        <TextView
+            android:id="@+id/lessonOrder"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="4dp"
+            android:text="Order: 1"
+            android:textSize="12sp"
+            app:layout_constraintStart_toEndOf="@id/lessonThumbnail"
+            app:layout_constraintTop_toBottomOf="@id/lessonDescription" />
+
+        <!-- Menu -->
+
+        <ImageView
+            android:id="@+id/menuLesson"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_more"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    ```
+
+</androidx.cardview.widget.CardView>
